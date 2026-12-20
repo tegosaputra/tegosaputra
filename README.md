@@ -39,12 +39,12 @@
 
 | Project | What it does |
 | --- | --- |
-| [ABSENAPEL](https://github.com/tegokkk/ABSENAPEL) | Student attendance with GPS validation, live selfies, leave requests, and attendance reports. |
-| [DECORMOMENT.BDL](https://github.com/tegokkk/DECORMOMENT.BDL) | Acrylic greeting board rental catalog in Bandar Lampung with WhatsApp ordering. |
-| [KonterKuota](https://github.com/tegokkk/E-COMMERCE) | Directory of mobile credit shops and data packages, with location filters and WhatsApp contact. |
-| [POINTER PHOTOBOOTH](https://github.com/tegokkk/PHOTOBOOTH1) | Browser-based photobooth with custom frames, per-slot retakes, 4R printing, and QR sharing. |
-| [TEGO.DEV](https://github.com/tegokkk/portoo) | Personal portfolio featuring my projects, skills, certificates, and CV. |
-| [VenueConnect Polinela](https://github.com/tegokkk/venueconnect) | Campus venue booking with availability calendars, scheduling conflict prevention, and reports. |
+| [ABSENAPEL](https://github.com/tegosaputra/ABSENAPEL) | Student attendance with GPS validation, live selfies, leave requests, and attendance reports. |
+| [DECORMOMENT.BDL](https://github.com/tegosaputra/DECORMOMENT.BDL) | Acrylic greeting board rental catalog in Bandar Lampung with WhatsApp ordering. |
+| [KonterKuota](https://github.com/tegosaputra/E-COMMERCE) | Directory of mobile credit shops and data packages, with location filters and WhatsApp contact. |
+| [POINTER PHOTOBOOTH](https://github.com/tegosaputra/PHOTOBOOTH1) | Browser-based photobooth with custom frames, per-slot retakes, 4R printing, and QR sharing. |
+| [TEGO.DEV](https://github.com/tegosaputra/portoo) | Personal portfolio featuring my projects, skills, certificates, and CV. |
+| [VenueConnect Polinela](https://github.com/tegosaputra/venueconnect) | Campus venue booking with availability calendars, scheduling conflict prevention, and reports. |
 
 ## About Me
 
