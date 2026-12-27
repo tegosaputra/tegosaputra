@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 316" width="1120" height="316" role="img" aria-labelledby="title desc">
+  <title id="title">Tego Saputra — Full-Stack Web Developer</title>
+  <desc id="desc">Bandar Lampung, Indonesia. Three blue layers form an exploded isometric view of a software stack.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".25">
+      <stop stop-color="#071427"/>
+      <stop offset="1" stop-color="#0b2551"/>
+    </linearGradient>
+    <linearGradient id="top" x2=".8" y2="1">
+      <stop stop-color="#83ddff"/>
+      <stop offset=".5" stop-color="#3385ff"/>
+      <stop offset="1" stop-color="#1344ef"/>
+    </linearGradient>
+    <linearGradient id="side">
+      <stop stop-color="#3b97ff"/>
+      <stop offset=".5" stop-color="#1640ce"/>
+      <stop offset=".5" stop-color="#082597"/>
+      <stop offset="1" stop-color="#1968f2"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <pattern id="grid" width="88" height="44" patternUnits="userSpaceOnUse">
+      <path d="M0 0 88 44M0 44 88 0" fill="none" stroke="#438bec" stroke-width="1.2"/>
+    </pattern>
+    <mask id="right"><rect x="515" width="605" height="316" fill="url(#fade)"/></mask>
+    <path id="slab" d="M-144 0q-8-4 0-8l136-68q8-4 16 0l136 68q8 4 0 8L8 68q-8 4-16 0Z"/>
+    <path id="rim" d="M-148-4v11q0 2 4 4l136 68q8 4 16 0l136-68q4-2 4-4V-4L0 67Z"/>
+    <path id="plus" d="M-6 0H6M0-6V6" stroke="#8cbcff" stroke-width="2"/>
+  </defs>
+  <rect width="1120" height="316" rx="22" fill="url(#paper)"/>
+  <rect width="1120" height="316" rx="22" fill="url(#grid)" mask="url(#right)" opacity=".38"/>
+  <g transform="translate(880 158)">
+    <g stroke="#79c6ff" stroke-dasharray="4 6" opacity=".65">
+      <path d="M-148-99V98M148-99V98M0-158V158"/>
+    </g>
+    <use xlink:href="#plus" x="-192" y="-96"/>
+    <use xlink:href="#plus" x="192" y="96"/>
+    <g transform="translate(0 57)" stroke="#448aff" stroke-width="1.6">
+      <use xlink:href="#rim" fill="#0a2782"/>
+      <use xlink:href="#slab" fill="#0e327f"/>
+      <use xlink:href="#slab" fill="url(#grid)" stroke="#6fbeff"/>
+    </g>
+    <g stroke="#6dbdff" stroke-width="1.6">
+      <use xlink:href="#rim" fill="url(#side)"/>
+      <use xlink:href="#slab" fill="#1255df"/>
+      <use xlink:href="#slab" transform="scale(.84)" stroke="#72bfff" fill="#1443ba"/>
+    </g>
+    <g transform="translate(0 -57)">
+      <use xlink:href="#rim" fill="url(#side)" stroke="#6ab6ff" stroke-width="1.4"/>
+      <use xlink:href="#slab" fill="url(#top)" stroke="#9ae3ff" stroke-width="2"/>
+      <g transform="matrix(1 .5 -1 .5 0 -4)" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round">
+        <path d="m-22-20-20 20 20 20M22-20 42 0 22 20M8-29-8 29"/>
+      </g>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="66" cy="70" r="7" fill="#74caff"/>
+    <text x="88" y="77" fill="#a1d6ff" font-weight="bold" font-size="19" letter-spacing="3">BANDAR LAMPUNG, ID</text>
+    <text x="54" y="182" font-size="96" font-weight="bold" letter-spacing="-5" fill="#faf9f5">Tego Saputra<tspan fill="#59b4ff">.</tspan></text>
+    <text x="60" y="247" fill="#d2e5ff" font-size="37" letter-spacing="-.6">Full-Stack Web Developer</text>
+  </g>
+</svg>
