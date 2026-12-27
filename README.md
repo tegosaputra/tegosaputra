@@ -14,3 +14,17 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tegosaputra&amp;theme=tokyonight" alt="Tego Saputra's GitHub stats" width="340" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tegosaputra&amp;theme=tokyonight" alt="Top languages by commit count for tegosaputra" width="340" />
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://streak-stats.demolab.com/?user=tegosaputra&amp;theme=tokyonight&amp;hide_border=true" />
+    <img src="https://streak-stats.demolab.com/?user=tegosaputra&amp;theme=tokyonight&amp;hide_border=true&amp;card_width=684&amp;card_height=180&amp;border_radius=5" alt="GitHub Streak for Tego Saputra, including current and longest contribution streaks" />
+  </picture>
+</p>
+
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tegosaputra/tegosaputra/snake/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/tegosaputra/tegosaputra/snake/snake.svg" width="100%" alt="A purple snake collecting Tego Saputra's GitHub contributions" />
+</picture>
